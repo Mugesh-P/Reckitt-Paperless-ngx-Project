@@ -58,9 +58,9 @@ export class DashboardComponent extends ComponentWithPermissions {
 
   get subtitle() {
     if (this.settingsService.displayName) {
-      return $localize`Hello ${this.settingsService.displayName}, welcome to ${environment.appTitle}`
+      return $localize`Hello ${this.settingsService.displayName}, welcome to your ${environment.appTitle} hub...`
     } else {
-      return $localize`Welcome to ${environment.appTitle}`
+      return $localize`Welcome to your ${environment.appTitle} hub...`
     }
   }
 
