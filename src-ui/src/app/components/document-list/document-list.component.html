@@ -192,7 +192,7 @@
           <thead>
             <tr>
               <th></th>
-              @if (activeDisplayFields.includes(DisplayField.ASN)) {
+              <!-- @if (activeDisplayFields.includes(DisplayField.ASN)) {
                 <th class="cursor-pointer"
                   pngxSortable="archive_serial_number"
                   title="Sort by ASN" i18n-title
@@ -200,8 +200,8 @@
                   [currentSortReverse]="list.sortReverse"
                   (sort)="onSort($event)"
                   i18n>ASN</th>
-              }
-              @if (activeDisplayFields.includes(DisplayField.CORRESPONDENT) && permissionService.currentUserCan(PermissionAction.View, PermissionType.Correspondent)) {
+              } -->
+              <!-- @if (activeDisplayFields.includes(DisplayField.CORRESPONDENT) && permissionService.currentUserCan(PermissionAction.View, PermissionType.Correspondent)) {
                 <th class="cursor-pointer"
                   pngxSortable="correspondent__name"
                   title="Sort by correspondent" i18n-title
@@ -209,7 +209,7 @@
                   [currentSortReverse]="list.sortReverse"
                   (sort)="onSort($event)"
                   i18n>Correspondent</th>
-              }
+              } -->
               @if (activeDisplayFields.includes(DisplayField.TITLE)) {
                 <th class="cursor-pointer"
                   pngxSortable="title"
@@ -232,7 +232,7 @@
                   (sort)="onSort($event)"
                   i18n>Owner</th>
               }
-              @if (activeDisplayFields.includes(DisplayField.NOTES) && notesEnabled) {
+              <!-- @if (activeDisplayFields.includes(DisplayField.NOTES) && notesEnabled) {
                 <th class="cursor-pointer"
                   pngxSortable="num_notes"
                   title="Sort by notes" i18n-title
@@ -240,7 +240,7 @@
                   [currentSortReverse]="list.sortReverse"
                   (sort)="onSort($event)"
                   i18n>Notes</th>
-              }
+              } -->
               @if (activeDisplayFields.includes(DisplayField.DOCUMENT_TYPE) && permissionService.currentUserCan(PermissionAction.View, PermissionType.DocumentType)) {
                 <th class="cursor-pointer"
                   pngxSortable="document_type__name"
@@ -277,7 +277,7 @@
                   (sort)="onSort($event)"
                   i18n>Added</th>
               }
-              @if (activeDisplayFields.includes(DisplayField.PAGE_COUNT)) {
+              <!-- @if (activeDisplayFields.includes(DisplayField.PAGE_COUNT)) {
                   <th class="cursor-pointer"
                     pngxSortable="page_count"
                     title="Sort by number of pages" i18n-title
@@ -285,7 +285,7 @@
                     [currentSortReverse]="list.sortReverse"
                     (sort)="onSort($event)"
                     i18n>Pages</th>
-                }
+                } -->
               @if (activeDisplayFields.includes(DisplayField.SHARED)) {
                 <th i18n>
                   Shared

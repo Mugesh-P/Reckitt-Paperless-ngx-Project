@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core'
 import { RouterModule, Routes } from '@angular/router'
-import { ConfigComponent } from './components/admin/config/config.component'
+// import { ConfigComponent } from './components/admin/config/config.component'
 import { LogsComponent } from './components/admin/logs/logs.component'
 import { SettingsComponent } from './components/admin/settings/settings.component'
 import { TasksComponent } from './components/admin/tasks/tasks.component'
@@ -14,7 +14,7 @@ import { DocumentListComponent } from './components/document-list/document-list.
 import { CorrespondentListComponent } from './components/manage/correspondent-list/correspondent-list.component'
 import { CustomFieldsComponent } from './components/manage/custom-fields/custom-fields.component'
 import { DocumentTypeListComponent } from './components/manage/document-type-list/document-type-list.component'
-import { MailComponent } from './components/manage/mail/mail.component'
+// import { MailComponent } from './components/manage/mail/mail.component'
 import { SavedViewsComponent } from './components/manage/saved-views/saved-views.component'
 import { StoragePathListComponent } from './components/manage/storage-path-list/storage-path-list.component'
 import { TagListComponent } from './components/manage/tag-list/tag-list.component'
@@ -129,18 +129,18 @@ export const routes: Routes = [
           componentName: 'DocumentTypeListComponent',
         },
       },
-      {
-        path: 'correspondents',
-        component: CorrespondentListComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.Correspondent,
-          },
-          componentName: 'CorrespondentListComponent',
-        },
-      },
+      // {
+      //   path: 'correspondents',
+      //   component: CorrespondentListComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.View,
+      //       type: PermissionType.Correspondent,
+      //     },
+      //     componentName: 'CorrespondentListComponent',
+      //   },
+      // },
       {
         path: 'storagepaths',
         component: StoragePathListComponent,
@@ -153,15 +153,15 @@ export const routes: Routes = [
           componentName: 'StoragePathListComponent',
         },
       },
-      {
-        path: 'logs',
-        component: LogsComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requireAdmin: true,
-          componentName: 'LogsComponent',
-        },
-      },
+      // {
+      //   path: 'logs',
+      //   component: LogsComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requireAdmin: true,
+      //     componentName: 'LogsComponent',
+      //   },
+      // },
       {
         path: 'trash',
         component: TrashComponent,
@@ -213,66 +213,66 @@ export const routes: Routes = [
           componentName: 'SettingsComponent',
         },
       },
-      {
-        path: 'config',
-        component: ConfigComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.Change,
-            type: PermissionType.AppConfig,
-          },
-          componentName: 'ConfigComponent',
-        },
-      },
-      {
-        path: 'tasks',
-        component: TasksComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.PaperlessTask,
-          },
-          componentName: 'TasksComponent',
-        },
-      },
-      {
-        path: 'customfields',
-        component: CustomFieldsComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.CustomField,
-          },
-          componentName: 'CustomFieldsComponent',
-        },
-      },
-      {
-        path: 'workflows',
-        component: WorkflowsComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.Workflow,
-          },
-          componentName: 'WorkflowsComponent',
-        },
-      },
-      {
-        path: 'mail',
-        component: MailComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.MailAccount,
-          },
-          componentName: 'MailComponent',
-        },
-      },
+      // {
+      //   path: 'config',
+      //   component: ConfigComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.Change,
+      //       type: PermissionType.AppConfig,
+      //     },
+      //     componentName: 'ConfigComponent',
+      //   },
+      // },
+      // {
+      //   path: 'tasks',
+      //   component: TasksComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.View,
+      //       type: PermissionType.PaperlessTask,
+      //     },
+      //     componentName: 'TasksComponent',
+      //   },
+      // },
+      // {
+      //   path: 'customfields',
+      //   component: CustomFieldsComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.View,
+      //       type: PermissionType.CustomField,
+      //     },
+      //     componentName: 'CustomFieldsComponent',
+      //   },
+      // },
+      // {
+      //   path: 'workflows',
+      //   component: WorkflowsComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.View,
+      //       type: PermissionType.Workflow,
+      //     },
+      //     componentName: 'WorkflowsComponent',
+      //   },
+      // },
+      // {
+      //   path: 'mail',
+      //   component: MailComponent,
+      //   canActivate: [PermissionsGuard],
+      //   data: {
+      //     requiredPermission: {
+      //       action: PermissionAction.View,
+      //       type: PermissionType.MailAccount,
+      //     },
+      //     componentName: 'MailComponent',
+      //   },
+      // },
       {
         path: 'usersgroups',
         component: UsersAndGroupsComponent,
@@ -283,18 +283,6 @@ export const routes: Routes = [
             type: PermissionType.User,
           },
           componentName: 'UsersAndGroupsComponent',
-        },
-      },
-      {
-        path: 'savedviews',
-        component: SavedViewsComponent,
-        canActivate: [PermissionsGuard],
-        data: {
-          requiredPermission: {
-            action: PermissionAction.View,
-            type: PermissionType.SavedView,
-          },
-          componentName: 'SavedViewsComponent',
         },
       },
     ],

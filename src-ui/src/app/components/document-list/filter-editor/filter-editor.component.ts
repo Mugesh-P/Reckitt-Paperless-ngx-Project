@@ -181,16 +181,16 @@ const DEFAULT_TEXT_FILTER_TARGET_OPTIONS = [
     id: TEXT_FILTER_TARGET_TITLE_CONTENT,
     name: $localize`Title & content`,
   },
-  { id: TEXT_FILTER_TARGET_ASN, name: $localize`ASN` },
-  {
-    id: TEXT_FILTER_TARGET_CUSTOM_FIELDS,
-    name: $localize`Custom fields`,
-  },
+  // { id: TEXT_FILTER_TARGET_ASN, name: $localize`ASN` },
+  // {
+  //   id: TEXT_FILTER_TARGET_CUSTOM_FIELDS,
+  //   name: $localize`Custom fields`,
+  // },
   { id: TEXT_FILTER_TARGET_MIME_TYPE, name: $localize`File type` },
-  {
-    id: TEXT_FILTER_TARGET_FULLTEXT_QUERY,
-    name: $localize`Advanced search`,
-  },
+  // {
+  //   id: TEXT_FILTER_TARGET_FULLTEXT_QUERY,
+  //   name: $localize`Advanced search`,
+  // },
 ]
 
 const TEXT_FILTER_TARGET_MORELIKE_OPTION = {
